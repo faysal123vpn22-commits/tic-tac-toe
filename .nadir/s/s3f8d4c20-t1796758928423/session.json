@@ -1,1 +1,1 @@
-{"phase": "running", "engine": "kilo", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1796758948, "events": [{"id": 1, "kind": "think", "text": "المشغّل بدأ — تهيئة البيئة", "at": 1796758948}], "step": "بدء"}
+{"phase": "done", "engine": "kilo", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1796758952, "events": [{"id": 1, "kind": "think", "text": "المشغّل بدأ — تهيئة البيئة", "at": 1796758948}], "step": "فشل", "exit": 1}
