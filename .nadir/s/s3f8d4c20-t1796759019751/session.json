@@ -1,1 +1,1 @@
-{"phase": "starting", "engine": "kilo", "model": "baidu/ernie-5.5-flash-preview:free", "updated": 1796759033, "events": [], "step": "تهيئة البيئة"}
+{"phase": "running", "engine": "kilo", "model": "baidu/ernie-5.5-flash-preview:free", "updated": 1796759035, "events": [{"id": 1, "kind": "think", "text": "المشغّل بدأ — تهيئة البيئة", "at": 1796759035}], "step": "بدء"}
